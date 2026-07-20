@@ -1,0 +1,13 @@
+{
+  "name": "ledger-board",
+  "version": "1.0.0",
+  "description": "Shared coordination board for events, programs, and small team projects — who's doing what, who's bringing what.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^4.19.2"
+  }
+}
